@@ -1,0 +1,15 @@
+{
+  "name": "scrapex",
+  "version": "1.0.0",
+  "description": "A powerful open-source web scraping toolkit",
+  "type": "module",
+  "bin": {
+    "scrapex": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["web-scraping", "scraper", "automation"],
+  "author": "Lelien Panda",
+  "license": "MIT"
+}

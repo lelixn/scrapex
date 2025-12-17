@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.DS_Store
+.vscode/
+coverage/
+npm/
+yarn-error.log
+logs/
+*.log
+.idea/
+*.iml
+.cache/
+*.tsbuildinfo
+src/config/header.js
