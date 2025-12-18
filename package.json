@@ -9,7 +9,15 @@
   "scripts": {
     "start": "node src/index.js"
   },
-  "keywords": ["web-scraping", "scraper", "automation"],
+  "keywords": [
+    "web-scraping",
+    "scraper",
+    "automation"
+  ],
   "author": "Lelien Panda",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
 }
